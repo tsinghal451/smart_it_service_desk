@@ -1,0 +1,112 @@
+[
+    {
+        "ticket_id": "TKT-1001",
+        "name": "Alice",
+        "department": "HR",
+        "description": "Server Down in HR block",
+        "category": "Incident",
+        "priority": "P1",
+        "status": "Open",
+        "created_at": "2026-04-29 15:01:55",
+        "type": "IncidentTicket"
+    },
+    {
+        "ticket_id": "TKT-1002",
+        "name": "Bob",
+        "department": "Finance",
+        "description": "Password Reset please",
+        "category": "Service Request",
+        "priority": "P4",
+        "status": "Open",
+        "created_at": "2026-04-29 15:01:55",
+        "type": "ServiceRequest"
+    },
+    {
+        "ticket_id": "TKT-1003",
+        "name": "Charlie",
+        "department": "IT",
+        "description": "Internet Down",
+        "category": "Incident",
+        "priority": "P2",
+        "status": "SLA Breached",
+        "created_at": "2026-04-29 10:01:55",
+        "type": "IncidentTicket"
+    },
+    {
+        "ticket_id": "TKT-1004",
+        "name": "Monitor",
+        "department": "IT",
+        "description": "High CPU Usage: 99%",
+        "category": "System Alert",
+        "priority": "P1",
+        "status": "Open",
+        "created_at": "2026-04-29 15:01:56",
+        "type": "IncidentTicket"
+    },
+    {
+        "ticket_id": "TKT-1005",
+        "name": "Dave",
+        "department": "Operations",
+        "description": "Printer not working",
+        "category": "Incident",
+        "priority": "P4",
+        "status": "Open",
+        "created_at": "2026-04-29 15:01:56",
+        "type": "IncidentTicket"
+    },
+    {
+        "ticket_id": "TKT-1006",
+        "name": "Dave",
+        "department": "Operations",
+        "description": "Printer not working",
+        "category": "Incident",
+        "priority": "P4",
+        "status": "Open",
+        "created_at": "2026-04-29 15:01:56",
+        "type": "IncidentTicket"
+    },
+    {
+        "ticket_id": "TKT-1007",
+        "name": "Dave",
+        "department": "Operations",
+        "description": "Printer not working",
+        "category": "Incident",
+        "priority": "P4",
+        "status": "Open",
+        "created_at": "2026-04-29 15:01:56",
+        "type": "IncidentTicket"
+    },
+    {
+        "ticket_id": "TKT-1008",
+        "name": "Dave",
+        "department": "Operations",
+        "description": "Printer not working",
+        "category": "Incident",
+        "priority": "P4",
+        "status": "Open",
+        "created_at": "2026-04-29 15:01:56",
+        "type": "IncidentTicket"
+    },
+    {
+        "ticket_id": "TKT-1009",
+        "name": "Dave",
+        "department": "Operations",
+        "description": "Printer not working",
+        "category": "Incident",
+        "priority": "P4",
+        "status": "Open",
+        "created_at": "2026-04-29 15:01:56",
+        "type": "IncidentTicket"
+    },
+    {
+        "ticket_id": "TKT-1011",
+        "name": "Eve",
+        "department": "DevOps",
+        "description": "Deploy new patch",
+        "category": "Change Request",
+        "priority": "P3",
+        "status": "Approved",
+        "created_at": "2026-04-29 15:01:56",
+        "type": "ChangeRecord"
+    }
+]

@@ -1,0 +1,12 @@
+description,category,status,related_issue,ticket_id,priority,type,department,created_at,name
+Server Down in HR block,Incident,Open,,TKT-1001,P1,IncidentTicket,HR,2026-04-29 15:01:55,Alice
+Password Reset please,Service Request,Open,,TKT-1002,P4,ServiceRequest,Finance,2026-04-29 15:01:55,Bob
+Internet Down,Incident,SLA Breached,,TKT-1003,P2,IncidentTicket,IT,2026-04-29 10:01:55,Charlie
+High CPU Usage: 99%,System Alert,Open,,TKT-1004,P1,IncidentTicket,IT,2026-04-29 15:01:56,Monitor
+Printer not working,Incident,Open,,TKT-1005,P4,IncidentTicket,Operations,2026-04-29 15:01:56,Dave
+Printer not working,Incident,Open,,TKT-1006,P4,IncidentTicket,Operations,2026-04-29 15:01:56,Dave
+Printer not working,Incident,Open,,TKT-1007,P4,IncidentTicket,Operations,2026-04-29 15:01:56,Dave
+Printer not working,Incident,Open,,TKT-1008,P4,IncidentTicket,Operations,2026-04-29 15:01:56,Dave
+Printer not working,Incident,Open,,TKT-1009,P4,IncidentTicket,Operations,2026-04-29 15:01:56,Dave
+Deploy new patch,Change Request,Approved,,TKT-1011,P3,ChangeRecord,DevOps,2026-04-29 15:01:56,Eve
+Problem Record: Recurring issue 'Printer not working' observed 5 times.,Problem Management,Open,Printer not working,TKT-1010,P1,ProblemRecord,IT InfoSec,2026-04-29 15:01:56,System Auto-generated

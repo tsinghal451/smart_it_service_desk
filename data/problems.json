@@ -1,0 +1,14 @@
+[
+    {
+        "ticket_id": "TKT-1010",
+        "name": "System Auto-generated",
+        "department": "IT InfoSec",
+        "description": "Problem Record: Recurring issue 'Printer not working' observed 5 times.",
+        "category": "Problem Management",
+        "priority": "P1",
+        "status": "Open",
+        "created_at": "2026-04-29 15:01:56",
+        "type": "ProblemRecord",
+        "related_issue": "Printer not working"
+    }
+]
